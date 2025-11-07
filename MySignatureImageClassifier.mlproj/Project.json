@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2025-11-07T17:42:33Z",
+        "event" : "projectCreated",
+        "id" : "A59AA669-288B-4D4C-A02F-EE5DF20734FB",
+        "subtitle" : "MySignatureImageClassifier",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Daniel Spady",
+  "createdDate" : "2025-11-07T17:42:33Z",
+  "description" : "Core ML training images on signatures",
+  "id" : "E383B329-CF25-40C2-9D2F-DDC9A3F4F81C",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2025-11-07T17:42:33Z",
+  "projectName" : "MySignatureImageClassifier",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "imageClassifier",
+  "title" : "Image Classification",
+  "version" : "1.1"
+}

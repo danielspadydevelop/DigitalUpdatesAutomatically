@@ -1,0 +1,51 @@
+{
+  "activityEntities" : [
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2025-11-07T17:44:36Z",
+        "event" : "dataSourceCreated",
+        "id" : "C6E8802E-401F-48A5-AC2D-0999312D4283",
+        "subtitle" : "training",
+        "title" : "Data Source Created"
+      }
+    ],
+    "dataSourceTrainingStarted",
+    [
+      {
+        "createdDate" : "2025-11-07T17:45:00Z",
+        "event" : "dataSourceTrainingStarted",
+        "id" : "EA560433-BB43-444D-8460-125A29803220",
+        "subtitle" : "MySignatureImageClassifier 1",
+        "title" : "Used By"
+      }
+    ],
+    "dataSourceMetrics",
+    [
+      {
+        "createdDate" : "2025-11-07T17:45:00Z",
+        "event" : "dataSourceMetrics",
+        "id" : "58B250F8-F2AB-4AD4-8915-9F4219D6C1B1",
+        "subtitle" : "10 Classes, 800 Items",
+        "title" : "Data Summary"
+      }
+    ]
+  ],
+  "createdDate" : "2025-11-07T17:44:36Z",
+  "dataPathRelativeToProjectURL" : "../../../../Downloads/Coding/Advanced%20iOS%20Volume%20Three/Project%20Source%20Code%20-%202019-05-26/project1-files/mnist-partial/training/",
+  "dataResult" : {
+    "createdDate" : "2025-11-07T17:44:36Z",
+    "dataSourceID" : "B46C2047-E36E-4D2B-840A-5079CE268108",
+    "dataURL" : "file:///Users/danielspady/Downloads/Coding/Advanced%20iOS%20Volume%20Three/Project%20Source%20Code%20-%202019-05-26/project1-files/mnist-partial/training/"
+  },
+  "dataURL" : "file:///Users/danielspady/Downloads/Coding/Advanced%20iOS%20Volume%20Three/Project%20Source%20Code%20-%202019-05-26/project1-files/mnist-partial/training/",
+  "experimentIDs" : [
+    "CF30A785-4E25-4D35-95F0-3DB0163DE18D"
+  ],
+  "id" : "B46C2047-E36E-4D2B-840A-5079CE268108",
+  "modifiedDate" : "2025-11-07T17:45:00Z",
+  "pathType" : 0,
+  "preferredFilename" : "training",
+  "title" : "training",
+  "version" : "1.0"
+}
